@@ -1,7 +1,7 @@
 "use client";
 
-import { colors, serif } from "@/lib/theme";
-import { PROMPTS } from "@/lib/commands";
+import { colors, serif } from "../theme";
+import { PROMPTS } from "../commands";
 import { Composer } from "./Composer";
 import { Pill } from "./Pill";
 

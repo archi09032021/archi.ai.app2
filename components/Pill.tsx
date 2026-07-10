@@ -1,7 +1,7 @@
 "use client";
 
 import { CSSProperties, ReactNode } from "react";
-import { colors } from "@/lib/theme";
+import { colors } from "../theme";
 
 export function Pill({
   onClick,

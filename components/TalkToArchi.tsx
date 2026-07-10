@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { EGGS, WAITS } from "@/lib/commands";
-import { ChatStreamEvent, UIMessage } from "@/lib/types";
-import { colors } from "@/lib/theme";
+import { EGGS, WAITS } from "../commands";
+import { ChatStreamEvent, UIMessage } from "../types";
+import { colors } from "../theme";
 import { Landing } from "./Landing";
 import { ChatView } from "./ChatView";
 

@@ -1,9 +1,9 @@
 "use client";
 
 import { RefObject } from "react";
-import { colors, serif } from "@/lib/theme";
-import { UIMessage } from "@/lib/types";
-import { renderArchiMarkdown } from "@/lib/markdown";
+import { colors, serif } from "../theme";
+import { UIMessage } from "../types";
+import { renderArchiMarkdown } from "./markdown";
 import { Composer } from "./Composer";
 import { Pill } from "./Pill";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { KeyboardEvent } from "react";
-import { colors } from "@/lib/theme";
+import { colors } from "../theme";
 
 export function Composer({
   value,
