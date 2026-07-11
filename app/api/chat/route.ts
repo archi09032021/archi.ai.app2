@@ -1,6 +1,11 @@
 import { Anthropic } from "@anthropic-ai/sdk";
 import { KNOWLEDGE } from "./persona";
 
+// Force Vercel to use the Edge Runtime for unbuffered streaming
+export const runtime = "edge";
+// Allow the stream up to 30 seconds to complete processing
+export const maxDuration = 30;
+
 // Initialize the Anthropic Client
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY || "",
